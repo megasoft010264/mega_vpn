@@ -40,8 +40,11 @@
 		cashe , allowed RODC password replication group (allowed for cashe ) ( first login pdc and then cash ) , add allowed or denied group of cahing password from pdc , prepopulate passwords ( note: must be in allowed group ) ,  
 19- Install From Media (IFM) :- ( note : ADC is recommended to be on core security and performance wise ) , IFM is prefered if connection is weak , demoting RODC make it workgroup , preparing media commands , 
 		ntdsutil , activate instance ntds , ifm , create sysvol full c:\IFMfolder , admin share ( tips & tricks ) , promote wizard , install from media checkbox , dns configured automatically , 
-20- Domain Controller upgrade from windows server 2016
-21-Install DC Using Answer File
+----------------------------------------------------
+20- Domain Controller upgrade from windows server 2016 :- versions of win and upgrade possibilities , backup is important (future plan ) , add iso of 2019 (current is 2016 ) , not upgraded directly due to being ADDC , use adprep , 
+		using cmd adprep.exe /forestPrep (update forest info , schema ) , the adprep.exe /domainprep , repeate upgrade steps or refresh , be carefull when upgrade from 2012 to 2016 is same steps but requist for key , 
+		use the standard key ( WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY ) , use the datacenter key ( CB7KF-BWN84-R7R2Y-793K2-8XDDG ) , core windows what if cmd closed (alt ctrl del , sign out and sign in ) or task manager , 
+21-Install DC Using Answer File :- 
 22-Disk Management
 23-Storage Space
 24- Storage Tier
