@@ -31,10 +31,14 @@
 		DNS ( As a service locator important ) , SID (sysprep important in imaging or cloning ) , note local user disapear for ADDC , GC Global catalog (search engine ) , ntds under server under site mean it is DC , 
 		repadmin ( replica ) , /showrepl , ADSI console ( show partitions ) 
 ----------------------------------------------------
-16-Operation Master Roles (roles of DC ):- Domain naming master role , scema master role , PDC emulator , RID , infrastructure , 
-17-Demote Domain Controller
-18-Read-only Domain Controller (RODC)
-19- Install From Media (IFM)
+16-Operation Master Roles (roles of DC ):- Domain naming master role , scema master role , PDC emulator , RID , infrastructure , add schema console must be regestered , adding attributes , transfer roles and seizeing them if 
+	disaster , 
+17-Demote Domain Controller :- remove ADDS roles and features will ask for demoting , force demoting to avoid trying of cotacting the PDC (domain naming role ) not prefered , set administrator password , DCpromo command (promote / Demote ) , 
+		dcpromo /forceremoval (if error to contact pdc use powershell ) , ntds settings is removed from server in AD sites and services console after demote , and can be deleted , 
+----------------------------------------------------
+18-Read-only Domain Controller (RODC) :- precreate read-only domain controller account... ( another way to add RODC ) continue from normal wizard , user delegation during precreation... , password replication policy , deny of password
+		cashe , allowed RODC password replication group (allowed for cashe ) ( first login pdc and then cash ) , add allowed or denied group of cahing password from pdc , prepopulate passwords ( note: must be in allowed group ) ,  
+19- Install From Media (IFM) :- ( note : ADC is recommended to be on core security and performance wise ) , IFM is prefered if connection is weak , 
 20- Domain Controller upgrade from windows server 2016
 21-Install DC Using Answer File
 22-Disk Management
