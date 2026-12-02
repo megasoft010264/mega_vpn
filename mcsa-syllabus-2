@@ -44,7 +44,8 @@
 20- Domain Controller upgrade from windows server 2016 :- versions of win and upgrade possibilities , backup is important (future plan ) , add iso of 2019 (current is 2016 ) , not upgraded directly due to being ADDC , use adprep , 
 		using cmd adprep.exe /forestPrep (update forest info , schema ) , the adprep.exe /domainprep , repeate upgrade steps or refresh , be carefull when upgrade from 2012 to 2016 is same steps but requist for key , 
 		use the standard key ( WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY ) , use the datacenter key ( CB7KF-BWN84-R7R2Y-793K2-8XDDG ) , core windows what if cmd closed (alt ctrl del , sign out and sign in ) or task manager , 
-21-Install DC Using Answer File :- 
+21-Install DC Using Answer File :- dnsmgmt.msc , ldap (protocol of search in AD ) , 2 service record for each service due to DC and ADDC , round robin is default in DNS records if more than one , kerberos ( authentication protocol ) , 
+		priority , weight , 
 22-Disk Management
 23-Storage Space
 24- Storage Tier
